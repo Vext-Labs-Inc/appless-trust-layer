@@ -13,3 +13,6 @@ This repository is a derivative of **AppLess** by Thesys Inc. and contributors, 
 ## Changed from upstream
 
 - `src/genos/telemetry.ts`: the upstream project's analytics key was removed. Analytics are off unless you set `EXPO_PUBLIC_POSTHOG_KEY` to your own key.
+- `src/genos/shell/KeyGate.tsx`: the API-key field is masked (`secureTextEntry`).
+- `package.json`: two scripts added, `check:drift` and `scorecard`.
+- `.env.example`: the comments were rewritten and the environment variables for the added features were documented.
